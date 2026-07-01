@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0259/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 千手千眼觀世音菩薩治病合藥經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1059.xml
+    old_id: T20n1059
+hash: sha256:bb43a9db8929776cd3d46e271a6c798d7768bee3f512a0b1cc889ba70df090f3
