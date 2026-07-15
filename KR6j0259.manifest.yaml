@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0259/v1
 canonical_location: https://kanripo.org/bkk/KR6j0259/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 千手千眼觀世音菩薩治病合藥經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0259_000.yaml, hash: 'sha256:bb43a9db8929776cd3d46e271a6c798d7768bee3f512a0b1cc889ba70df090f3'}
-  - {seq: 1, filename: KR6j0259_001.yaml, hash: 'sha256:d96e2e4020109037b61005072af0f48b7f9bd8ac208eaaed7ae38c83b5bfd297'}
+  - {seq: 1, filename: KR6j0259_001.yaml, hash: 'sha256:82b065ca780c59d603484bbd2cbfd6b1ca677d608acb66dceeeccfc6771cfbf9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0259_000.markers.yaml, hash: 'sha256:92453155341d2fbd154e83430ca4115f30df7f9f857c97634a11500942b8cdee'}
-  - {seq: 1, role: markers, filename: assets/KR6j0259_001.markers.yaml, hash: 'sha256:2aced3f27f4f35cca07114eb4cb86561c2c695236ce7252af5d01fdef664f2bd'}
+  - {seq: 1, role: markers, filename: assets/KR6j0259_001.markers.yaml, hash: 'sha256:67145e550cc410deecd25be4d808f7237054df0b8bfb1b948b8793ff6c632ecf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
     經'
   type: juan
   level: 1
-hash: sha256:5d3b398a2caba250075a5613ad855b2da92945849892e352974f4bc337946a2f
+hash: sha256:78ca405b0e3b3d6eb702f7b3b40562b0d62a2b5ebe58e2b2a59566663177f551
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
